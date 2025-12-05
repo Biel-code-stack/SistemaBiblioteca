@@ -1,0 +1,195 @@
+MANUAL DO USUÁRIO – Sistema de Biblioteca Universitaria.
+
+1. Introdução
+  Este sistema tem como objetivo realizar o controle básico de uma biblioteca: 
+cadastro de livros, cadastro de usuários, empréstimos, devoluções e consultas.
+O sistema é totalmente baseado em menus e salva todas as informações em arquivos de texto.
+
+  Arquivos utilizados automaticamente:
+  - livros.txt
+  - usuarios.txt
+  - emprestimos.txt
+  Não e necessário a criar estes arquivos manualmente,pois 
+  o programa cria quando necessário.
+
+2. Como executar o sistema
+
+  1. Abra o Dev C++ ou outro compilador da linguagem C
+  2. Compile o arquivo BibliotecUniversitaria.c
+  3. Compile e execute o programa
+  4. O menu pricipal sera exibido com todas opcões disponiveis 
+  no Sistema de Gerenciamento de Biblioteca Universitaria
+
+3. Menu Principal
+  Ao iniciar, o usuário verá:
+
+ ====== Sistema da Biblioteca Universitaria ======
+ 1 - Area de Livros
+ 2 - Area de Usuarios
+ 3 - Emprestimos
+ 4 - Relatorios
+ 5 - Busca Avancada
+ 0 - Sair
+  -O Usuário deve digitar o número correspondente à opção desejada.
+
+
+4. Área de Livros
+  Ao selecionar "1" no menu principal o Usuário tera esse resultado:
+
+---- Area de Livros ----
+1 - Cadastrar Livro
+2 - Listar Livros
+3 - Pesquisar por codigo
+4 - Pesquisar por título/autor
+0 - Voltar 
+Opcao:  
+   
+   4.1 Cadastrar Livro
+    Permite adicionar um novo livro ao sistema.São solicitados:
+  - Código
+  - Titulo
+  - Autor
+  - Ano
+  - Quantidade de exemplares
+    *O livro é salvo em livros.txt.
+   
+   4.2 Listar Livros
+   - Exibe todos os livros cadastrados com seu código, título e 
+     quantidade disponivel.
+   
+   4.3 Pesquisar por Código
+   - O usuário informa um código do livro e o sistema mostra os detalhes.
+
+   4.4 Pesquisar por Título ou Autor
+   - Permite buscar livros digitando parte do nome do título ou autor.
+
+5. Area de Usuários
+  Ao selecionar "2" no menu principal:
+
+---- Area de Usuarios ----
+1 - Cadastrar Usuario
+2 - Listar Usuarios
+3 - Pesquisar por Matricula
+4 - Pesquisar por nome
+0 - Voltar
+
+   5.1 Cadastrar Usuario
+   O sistema solicita:
+   - Matricula 
+   - Nome
+   - Curso
+    *Salvo automaticamente em usuarios.txt.
+
+   5.2 Listar Usuários
+   - Mostra todos usuários cadastrados.
+
+   5.3 Pesquisar por Matrícula
+   - Localiza um usuário exato pelo número de matrícula.
+
+   5.4 Pesquisar por Nome
+   - Busca usando parte do nome
+
+
+6. Empresrtimos
+  Ao selecionar 3 no menu pricipal:
+
+---- Movimentacoes ----
+1 - Emprestar
+2 - Devolver
+0 - Voltar
+
+   6.1 Emprestar
+
+    - O sistema solicita:
+
+    - Código do empréstimo
+
+    - Matrícula do usuário
+
+    - Código do livro
+
+     Registra:
+
+    - Data de retirada (hoje)
+
+    - Data prevista de devolução (7 dias depois)
+
+    - Marca o livro como retirado (exemplares--)
+
+     *Gravado em emprestimos.txt.
+
+
+   6.2 Devolver
+     O usuário informa o código do empréstimo.
+
+    - O sistema marca empréstimo como finalizado
+
+    - Devolve 1 exemplar ao livro
+
+    - Atualiza o arquivo
+
+
+7. Relatórios
+  Menu acessado pela opção 4:
+
+---- Relatorios ----
+1 - Livros mais emprestados
+2 - Pessoas com atraso
+3 - Emprestimos ativos
+4 - Busca Avancada
+0 - Voltar 
+
+   7.1 Livros mais emprestados
+     Mostra um ranking simples com quantidade total de empréstimos por livro.
+
+
+   7.2 Pessoas com atraso
+     Lista usuários que não devolveram o livro no prazo correto.
+
+   7.3 Empréstimos ativos
+     Mostra todos os empréstimos que ainda não foram devolvidos.
+
+   7.4 Busca Avançada
+     O usuário informa um código de livro, e o sistema exibe:
+
+     - Dados completos do livro
+
+     - Histórico de todos os empréstimos
+
+     - Quem pegou
+
+     - Datas
+
+     - Situação (em andamento, atrasado, finalizado)
+
+
+8. Encerrando o Sistema
+   -Basta escolher a opção "0 - Sair", os dados estarão salvos automaticamente.
+
+
+9. Mensagens de Erro Comuns
+   Erro	                       Motivo	                           Solução
+“Livro não encontrado”	       Código não existe	  Cadastre o livro antes.
+“Usuário não encontrado"       Matrícula incorreta	  Verifique o número digitado.
+“Sem exemplares”	       Todos foram emprestados	  Aguarde devolução.
+“Empréstimo não encontrado”    Código inexistente	  Use um código válido.
+
+//Os Erros, motivos e Soluções para cada erro estao descritos e linha//                
+        
+             
+10. Conclusão
+  O sistema permite controlar de forma simples:
+
+    - Livros
+
+    - Usuários
+
+    - Empréstimos
+
+    - Relatórios
+
+    - Consultas completas
+
+  Ele funciona totalmente com arquivos de texto e menus fáceis de navegar.
+
+	
